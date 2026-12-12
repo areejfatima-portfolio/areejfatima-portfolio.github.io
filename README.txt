@@ -1,0 +1,1 @@
+Open index.html to preview. Upload index.html, style.css, script.js and images folder to GitHub Pages. Please confirm the older social media screenshots can be published. The work descriptions do not claim unverified outcomes. Group photos included based on your permission.
